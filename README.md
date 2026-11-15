@@ -2,5 +2,7 @@
 
 ## Mis repositorios
 
-- [dev-notes](https://github.com/dataranha/dev-notes): mis apuntes de desarrollo
-- [code-lab](https://github.com/dataranha/code-lab): experimentos y pruebas de código
+| Repositorio | Qué encontrarás |
+|---|---|
+| [dev-notes](https://github.com/dataranha/dev-notes) | Apuntes de desarrollo: conceptos, comandos y errores resueltos |
+| [code-lab](https://github.com/dataranha/code-lab) | Experimentos, ejercicios y pequeños proyectos de código |
