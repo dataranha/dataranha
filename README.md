@@ -5,7 +5,7 @@ Desarrollador basado en Madrid. Te doy la bienvenida a mi espacio de GitHub, don
 ### Mis repositorios
 
 | Repositorio | Qué encontrarás |
-|---|---|
+| :--- | :--- |
 | [dev-notes](https://github.com/dataranha/dev-notes) | Apuntes de desarrollo: conceptos, comandos y errores resueltos |
 | [code-lab](https://github.com/dataranha/code-lab) | Experimentos, ejercicios y pequeños proyectos de código |
 
@@ -13,6 +13,6 @@ Desarrollador basado en Madrid. Te doy la bienvenida a mi espacio de GitHub, don
 
 | Categoría | Tecnologías |
 | :--- | :--- |
-| **Lenguajes** | [![Lenguajes](https://skillicons.dev/icons?i=java,cs,kotlin,py,ts)](https://skillicons.dev) |
-| **Bases de datos** | [![Bases de datos](https://skillicons.dev/icons?i=mysql,postgres)](https://skillicons.dev) |
-| **Infraestructura & DevOps** | [![DevOps](https://skillicons.dev/icons?i=linux,git,docker,aws)](https://skillicons.dev) |
+| **Lenguajes** | ![Java, C#, Kotlin, Python, TypeScript](https://skillicons.dev/icons?i=java,cs,kotlin,py,ts) |
+| **Bases de datos** | ![MySQL, PostgreSQL](https://skillicons.dev/icons?i=mysql,postgres) |
+| **Infraestructura & DevOps** | ![Linux, Git, Docker, AWS](https://skillicons.dev/icons?i=linux,git,docker,aws) |
