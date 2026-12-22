@@ -1,6 +1,8 @@
 # Hola, soy David
 
-Desarrollador basado en Madrid. Te doy la bienvenida a mi espacio de GitHub, donde documento lo que aprendo y pruebo código nuevo.
+Desarrollador basado en Madrid. 
+
+Bienvenido a mi perfil de GitHub, donde documento lo que aprendo, organizo apuntes y pruebo código nuevo.
 
 ### Mis repositorios
 
