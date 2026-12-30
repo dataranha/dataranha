@@ -1,6 +1,8 @@
 # Hola, soy David
 
-Desarrollador basado en Madrid. 
+Desarrollador de software. 
+
+![Ubicación](https://img.shields.io/badge/Madrid-España-blue?style=flat-square)
 
 Bienvenido a mi perfil de GitHub, donde documento lo que aprendo, organizo apuntes y pruebo código nuevo.
 
